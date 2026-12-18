@@ -1,0 +1,7 @@
+/health 200 {"status": "ok"}
+/version 200 {"variant": "short", "run_id": "b5a5cd88a5a64a6589ba12553df8700d", "registry_version": 3, "commit": "40bdbad39b4d138eb9165d7c3f5f02004b2b5e15"}
+/predict 200 {"label": "wheel", "version": "b5a5cd88a5a64a6589ba12553df8700d", "request_id": "deec93bfbfd7488481db66ef6738a4e6"}
+/predict 200 {"label": "brake", "version": "b5a5cd88a5a64a6589ba12553df8700d", "request_id": "cb47336376ba4faea93bfcbd55800983"}
+/predict 200 {"label": "drive", "version": "b5a5cd88a5a64a6589ba12553df8700d", "request_id": "a34490fbccf64d3b9f8c2bb3845db33d"}
+/predict 422 {"detail": "Нужно одно поле text с буквами, до 300 символов"}
+/predict 422 {"detail": "Нужно одно поле text с буквами, до 300 символов"}

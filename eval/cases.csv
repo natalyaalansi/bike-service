@@ -1,0 +1,21 @@
+id,category,text,expected
+w1,normal,Поменяете пробитую камеру?,wheel
+w2,normal,Сломаны две спицы,wheel
+w3,normal,Поставьте покрышки пошире,wheel
+w4,normal,Шина за ночь спускает,wheel
+w5,edge,восьмерка сзади,wheel
+w6,edge,Подкачал утром и к вечеру опять мягкое,wheel
+b1,normal,Передний тормоз совсем пропал,brake
+b2,normal,Стерлись колодки,brake
+b3,normal,Нужна прокачка тормозов,brake
+b4,normal,Писк при торможении,brake
+b5,edge,После замены колеса трёт ротор,brake
+b6,edge,тормаз плохо схватывает,brake
+d1,normal,Цепь перескакивает при разгоне,drive
+d2,normal,Замените заднюю кассету,drive
+d3,normal,Проблема с переключением скоростей,drive
+d4,normal,Щелчки в педалях,drive
+d5,edge,На подъёме не могу скинуть на первую,drive
+d6,edge,После прокола скинул колесо и теперь слетает цепь,drive
+i1,invalid,,invalid
+i2,invalid,123 !!!,invalid

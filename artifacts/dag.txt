@@ -1,0 +1,4 @@
+<Task(BashOperator): prepare>
+    <Task(BashOperator): evaluate>
+        <Task(BashOperator): validate>
+            <Task(BashOperator): publish>

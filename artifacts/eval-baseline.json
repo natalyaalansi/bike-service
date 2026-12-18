@@ -1,0 +1,178 @@
+{
+  "accuracy": 0.7222222222222222,
+  "invalid_ok": 2,
+  "labels": [
+    "wheel",
+    "brake",
+    "drive",
+    "invalid"
+  ],
+  "matrix": [
+    [
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      3,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "cases": [
+    {
+      "id": "w1",
+      "category": "normal",
+      "text": "Поменяете пробитую камеру?",
+      "expected": "wheel",
+      "prediction": "wheel"
+    },
+    {
+      "id": "w2",
+      "category": "normal",
+      "text": "Сломаны две спицы",
+      "expected": "wheel",
+      "prediction": "wheel"
+    },
+    {
+      "id": "w3",
+      "category": "normal",
+      "text": "Поставьте покрышки пошире",
+      "expected": "wheel",
+      "prediction": "wheel"
+    },
+    {
+      "id": "w4",
+      "category": "normal",
+      "text": "Шина за ночь спускает",
+      "expected": "wheel",
+      "prediction": "wheel"
+    },
+    {
+      "id": "w5",
+      "category": "edge",
+      "text": "восьмерка сзади",
+      "expected": "wheel",
+      "prediction": "wheel"
+    },
+    {
+      "id": "w6",
+      "category": "edge",
+      "text": "Подкачал утром и к вечеру опять мягкое",
+      "expected": "wheel",
+      "prediction": "wheel"
+    },
+    {
+      "id": "b1",
+      "category": "normal",
+      "text": "Передний тормоз совсем пропал",
+      "expected": "brake",
+      "prediction": "wheel"
+    },
+    {
+      "id": "b2",
+      "category": "normal",
+      "text": "Стерлись колодки",
+      "expected": "brake",
+      "prediction": "brake"
+    },
+    {
+      "id": "b3",
+      "category": "normal",
+      "text": "Нужна прокачка тормозов",
+      "expected": "brake",
+      "prediction": "wheel"
+    },
+    {
+      "id": "b4",
+      "category": "normal",
+      "text": "Писк при торможении",
+      "expected": "brake",
+      "prediction": "brake"
+    },
+    {
+      "id": "b5",
+      "category": "edge",
+      "text": "После замены колеса трёт ротор",
+      "expected": "brake",
+      "prediction": "wheel"
+    },
+    {
+      "id": "b6",
+      "category": "edge",
+      "text": "тормаз плохо схватывает",
+      "expected": "brake",
+      "prediction": "brake"
+    },
+    {
+      "id": "d1",
+      "category": "normal",
+      "text": "Цепь перескакивает при разгоне",
+      "expected": "drive",
+      "prediction": "drive"
+    },
+    {
+      "id": "d2",
+      "category": "normal",
+      "text": "Замените заднюю кассету",
+      "expected": "drive",
+      "prediction": "drive"
+    },
+    {
+      "id": "d3",
+      "category": "normal",
+      "text": "Проблема с переключением скоростей",
+      "expected": "drive",
+      "prediction": "wheel"
+    },
+    {
+      "id": "d4",
+      "category": "normal",
+      "text": "Щелчки в педалях",
+      "expected": "drive",
+      "prediction": "wheel"
+    },
+    {
+      "id": "d5",
+      "category": "edge",
+      "text": "На подъёме не могу скинуть на первую",
+      "expected": "drive",
+      "prediction": "drive"
+    },
+    {
+      "id": "d6",
+      "category": "edge",
+      "text": "После прокола скинул колесо и теперь слетает цепь",
+      "expected": "drive",
+      "prediction": "drive"
+    },
+    {
+      "id": "i1",
+      "category": "invalid",
+      "text": "",
+      "expected": "invalid",
+      "prediction": "invalid"
+    },
+    {
+      "id": "i2",
+      "category": "invalid",
+      "text": "123 !!!",
+      "expected": "invalid",
+      "prediction": "invalid"
+    }
+  ]
+}

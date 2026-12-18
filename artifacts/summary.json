@@ -1,0 +1,9 @@
+{
+  "requests": 5,
+  "client_errors": 2,
+  "server_errors": 0,
+  "mean_ms": 3.416,
+  "max_ms": 5.26,
+  "mean_inference_ms": 2.209,
+  "chars_total": 42
+}

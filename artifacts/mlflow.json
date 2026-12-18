@@ -1,0 +1,151 @@
+{
+  "experiment": "bike-repairs",
+  "experiment_id": "1",
+  "current": "b5a5cd88a5a64a6589ba12553df8700d",
+  "runs": [
+    {
+      "run_id": "2b1abd408fb047a0a3251bd415051075",
+      "status": "FINISHED",
+      "registry_version": 1,
+      "params": {
+        "variant": "long",
+        "commit": "40bdbad39b4d138eb9165d7c3f5f02004b2b5e15",
+        "train_sha256": "4a56fa98cf6d4c20f97c84c6481ee712987bcf7c5bebe9b6c976ccf07db842e6",
+        "eval_sha256": "92684a0cd9749889937f2373f6d5356f4b205b07c4ce910546c434912df1b5b4",
+        "command": "python -m pipeline.run all long",
+        "python": "3.12.9",
+        "scikit-learn": "1.6.1",
+        "numpy": "2.2.4",
+        "scipy": "1.15.2",
+        "mlflow": "2.22.2",
+        "cloudpickle": "3.1.1",
+        "analyzer": "char_wb",
+        "ngram_range": "(3, 5)",
+        "seed": "317",
+        "C": "4",
+        "max_iter": "500",
+        "solver": "lbfgs",
+        "threshold": "0.8",
+        "features": "1585"
+      },
+      "metrics": {
+        "accuracy": 0.8333333333333334,
+        "invalid_ok": 2.0
+      },
+      "model_sha256": "51436d1da39cf16e6db300119b03638f4859a6a2171ab4f8d6d37ef2612ca041",
+      "artifacts": [
+        "eval.json",
+        "inputs.json",
+        "model"
+      ]
+    },
+    {
+      "run_id": "ec85b9eac4aa4e8aa5ab122420bdfa85",
+      "status": "FINISHED",
+      "registry_version": null,
+      "params": {
+        "variant": "baseline",
+        "commit": "40bdbad39b4d138eb9165d7c3f5f02004b2b5e15",
+        "train_sha256": "4a56fa98cf6d4c20f97c84c6481ee712987bcf7c5bebe9b6c976ccf07db842e6",
+        "eval_sha256": "92684a0cd9749889937f2373f6d5356f4b205b07c4ce910546c434912df1b5b4",
+        "command": "python -m pipeline.run all baseline",
+        "python": "3.12.9",
+        "scikit-learn": "1.6.1",
+        "numpy": "2.2.4",
+        "scipy": "1.15.2",
+        "mlflow": "2.22.2",
+        "cloudpickle": "3.1.1",
+        "analyzer": "word",
+        "ngram_range": "(1, 1)",
+        "seed": "317",
+        "C": "4",
+        "max_iter": "500",
+        "solver": "lbfgs",
+        "threshold": "0.8",
+        "features": "128"
+      },
+      "metrics": {
+        "accuracy": 0.7222222222222222,
+        "invalid_ok": 2.0
+      },
+      "model_sha256": "d2c927bdea63a7090b6316ad61122d51ef49c71111b7a8d28f60638cc11acf15",
+      "artifacts": [
+        "eval.json",
+        "inputs.json",
+        "model"
+      ]
+    },
+    {
+      "run_id": "538e1d956bca47cf93a501ecc7575605",
+      "status": "FINISHED",
+      "registry_version": 2,
+      "params": {
+        "variant": "short",
+        "commit": "40bdbad39b4d138eb9165d7c3f5f02004b2b5e15",
+        "train_sha256": "4a56fa98cf6d4c20f97c84c6481ee712987bcf7c5bebe9b6c976ccf07db842e6",
+        "eval_sha256": "92684a0cd9749889937f2373f6d5356f4b205b07c4ce910546c434912df1b5b4",
+        "command": "python -m pipeline.run all short",
+        "python": "3.12.9",
+        "scikit-learn": "1.6.1",
+        "numpy": "2.2.4",
+        "scipy": "1.15.2",
+        "mlflow": "2.22.2",
+        "cloudpickle": "3.1.1",
+        "analyzer": "char_wb",
+        "ngram_range": "(2, 4)",
+        "seed": "317",
+        "C": "4",
+        "max_iter": "500",
+        "solver": "lbfgs",
+        "threshold": "0.8",
+        "features": "1348"
+      },
+      "metrics": {
+        "accuracy": 0.8888888888888888,
+        "invalid_ok": 2.0
+      },
+      "model_sha256": "2b4efadd52ea29b49884e5cbdd4a5ea245d224879e7bafc434ca07034bf1de9b",
+      "artifacts": [
+        "eval.json",
+        "inputs.json",
+        "model"
+      ]
+    },
+    {
+      "run_id": "b5a5cd88a5a64a6589ba12553df8700d",
+      "status": "FINISHED",
+      "registry_version": 3,
+      "params": {
+        "variant": "short",
+        "commit": "40bdbad39b4d138eb9165d7c3f5f02004b2b5e15",
+        "train_sha256": "4a56fa98cf6d4c20f97c84c6481ee712987bcf7c5bebe9b6c976ccf07db842e6",
+        "eval_sha256": "92684a0cd9749889937f2373f6d5356f4b205b07c4ce910546c434912df1b5b4",
+        "command": "python -m pipeline.run all short",
+        "python": "3.12.9",
+        "scikit-learn": "1.6.1",
+        "numpy": "2.2.4",
+        "scipy": "1.15.2",
+        "mlflow": "2.22.2",
+        "cloudpickle": "3.1.1",
+        "analyzer": "char_wb",
+        "ngram_range": "(2, 4)",
+        "seed": "317",
+        "C": "4",
+        "max_iter": "500",
+        "solver": "lbfgs",
+        "threshold": "0.8",
+        "features": "1348"
+      },
+      "metrics": {
+        "accuracy": 0.8888888888888888,
+        "invalid_ok": 2.0
+      },
+      "model_sha256": "2b4efadd52ea29b49884e5cbdd4a5ea245d224879e7bafc434ca07034bf1de9b",
+      "artifacts": [
+        "eval.json",
+        "inputs.json",
+        "model"
+      ]
+    }
+  ]
+}

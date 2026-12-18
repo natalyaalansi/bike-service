@@ -1,0 +1,50 @@
+[
+  {
+    "run_id": "manual__2026-12-18T05:42:48+00:00",
+    "state": "success",
+    "start_utc": "2026-12-18 05:42:48.000000",
+    "end_utc": "2026-12-18 05:43:32.040349",
+    "tasks": {
+      "prepare": "success",
+      "evaluate": "success",
+      "validate": "success",
+      "publish": "success"
+    }
+  },
+  {
+    "run_id": "manual__2026-12-18T05:43:53+00:00",
+    "state": "failed",
+    "start_utc": "2026-12-18 05:43:53.000000",
+    "end_utc": "2026-12-18 05:44:21.490671",
+    "tasks": {
+      "prepare": "success",
+      "evaluate": "success",
+      "validate": "failed",
+      "publish": "upstream_failed"
+    }
+  },
+  {
+    "run_id": "manual__2026-12-18T05:44:41+00:00",
+    "state": "success",
+    "start_utc": "2026-12-18 05:44:41.000000",
+    "end_utc": "2026-12-18 05:45:11.423491",
+    "tasks": {
+      "prepare": "success",
+      "evaluate": "success",
+      "validate": "success",
+      "publish": "success"
+    }
+  },
+  {
+    "run_id": "manual__2026-12-18T05:45:29+00:00",
+    "state": "success",
+    "start_utc": "2026-12-18 05:45:29.000000",
+    "end_utc": "2026-12-18 05:46:06.151691",
+    "tasks": {
+      "prepare": "success",
+      "evaluate": "success",
+      "validate": "success",
+      "publish": "success"
+    }
+  }
+]
